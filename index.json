@@ -2,6 +2,57 @@
   "schema": 1,
   "builds": [
     {
+      "user": "pif0",
+      "branch": "xt4",
+      "ref": "pif0/xt4",
+      "slug": "xt4",
+      "sha": "6487c8679acab44d457d5297e2d1ddda0cf36559",
+      "tag": "pif0_xt4_6487c86",
+      "version": "2026.12.29",
+      "built_at": "2026-12-29T15:39:53.176307+00:00",
+      "published_at": "2026-12-29T15:54:58Z",
+      "status": "current",
+      "ahead": 1,
+      "behind": 67,
+      "refreshed_at": "2026-12-29T15:54:58Z",
+      "autoloader": false,
+      "cameras": [
+        {
+          "firmware": "xt4-212",
+          "model": "X-T4",
+          "version": "2.12",
+          "tested": false
+        }
+      ],
+      "new": [
+        "First FujiMod build for the X-T4 (firmware 2.12). It runs from the SD card.",
+        "Four more film simulations: NOSTALGIC Neg., REALA ACE, Neutral and Positive Film. HIDE FILMS takes the ones you don't use out of the lists.",
+        "HALATION: a film-like glow around bright lights, with a choice of strength, size and color.",
+        "CLARITY photos are finished several times faster with the same picture, also in CL and CH. CLARITY REVIEW chooses whether the image review waits for the finished photo.",
+        "PHOTO BORDER: a white, black or gray border around saved JPEGs, with ratios from 17:6 to 1:1.",
+        "HIGH ISO NR has two more choices: LUMA NR OFF and COLOR NR LOW.",
+        "PIXEL SHIFT takes 20 photos with half-pixel sensor moves in one press, also at several positions of the focus. A program on a computer merges them: https://github.com/openfugaku/openfugaku-tools/tree/main/crates/pixel-shift",
+        "MOVIE MODE has 4K 3:2 and FHD 3:2, with a taller picture than 16:9.",
+        "SUPERSAMPLING records Full HD from the 4K readout, up to 29.97P, for finer detail and less moire.",
+        "New menu and Q menu with grouped pages, larger film pictures and touch. MENU STYLE chooses between the X100VI's arrangement and the camera's own."
+      ],
+      "test": [
+        "The menu and the Q menu: rows that do nothing, wrong values, or slow or flickering screens.",
+        "HALATION, CLARITY and PHOTO BORDER together, in single shots, CL and CH, and in RAW CONVERSION.",
+        "3:2 movies and SUPERSAMPLING: recording and playback, and 3:2 over HDMI if you have a recorder.",
+        "PIXEL SHIFT with your lens and tripod, and how the merged picture looks."
+      ],
+      "problems": [
+        "There is no autostart in a community build for this camera: hold Fn1 and press in the rear dial while turning the camera on, every time.",
+        "The same mods were tested by hand on an X-T4. This package, with the publisher's name in live view, has only run in the emulator. To hide the name: SET UP > DEVTOOLS > BUILD OVERLAY > OFF.",
+        "HALATION isn't drawn in CL, CH and PRE-SHOT ES; RAW CONVERSION can add it afterwards. Panoramas get no HALATION and no PHOTO BORDER.",
+        "With SUPERSAMPLING on, the shooting screen says FHD, the same as without it. In playback, 3:2 movies don't show the quality icon.",
+        "Some of FujiMod's functions have no icon yet in the list for the function buttons.",
+        "With CONNECTION MODE on USB TETHER AUTO and a computer connected, the camera holds new photos for the computer, as it does without FujiMod. Choose USB CARD READER or unplug the cable to use playback.",
+        "3:2 movies over HDMI haven't been tested."
+      ]
+    },
+    {
       "user": "MariMul",
       "branch": "MariMul-xt20-audit13",
       "ref": "MariMul-xt20-audit13",
