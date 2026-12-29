@@ -9,12 +9,12 @@
       "sha": "7cf14980c17acfb990e1b150a60f3c1447a6d921",
       "tag": "MariMul_MariMul-xt20-audit13_7cf1498",
       "version": "2026.12.29",
-      "built_at": "2026-12-29T08:35:25.061937+00:00",
-      "published_at": "2026-12-29T09:06:39Z",
+      "built_at": "2026-12-29T09:22:30.801466+00:00",
+      "published_at": "2026-12-29T10:40:33Z",
       "status": "current",
       "ahead": 216,
-      "behind": 1479,
-      "refreshed_at": "2026-12-29T09:42:30Z",
+      "behind": 1496,
+      "refreshed_at": "2026-12-29T10:40:33Z",
       "autoloader": true,
       "cameras": [
         {
@@ -36,7 +36,8 @@
         "Focus and capture aids: Focus Peaking, Snap Focus, Zone Focus, Focus Bracketing, Focus Stacking, Interval Timer, AE Bracketing settings, and Custom Settings Bracketing",
         "Exposure, framing, and image quality: False Color, Highlight Meter, RAW View Assist, RAW Exposure, Custom Aspect Ratios with RAW Crop File, Framing Guidelines, Surround View, Anamorphic Desqueeze (live view and JPEG), and Ultrafine JPEG",
         "Video features: F-Log, Movie Film simulation, higher Video Bitrate, and extended Clip Length",
-        "Camera utilities: fast Electronic Level, HUD Layout, Eye Sensor Delay, Date Folders, SD Volume Name, Internal Data Backup, and optional SD Autostart"
+        "Camera utilities: fast Electronic Level, HUD Layout, Eye Sensor Delay, Date Folders, SD Volume Name, Internal Data Backup, and optional SD Autostart",
+        "Thanks to @wuglenn (tons of X-T20 Focal UI, icon, menu, and playback fixes), @opok (XPP key bindings, Fn icons and persistence, and AE-L/AF-L/Q remapping), @chris-rudmin (shared Focal UI and SD autostart fixes plus X-T20 Focus Bracketing, Color Chrome, and native grain fixes), @SapneshNaik (shared XPP/XP4 menu, font, and film fixes), all the testers in Discord — and of course @justjake for creating FujiMod, Focal UI, and all the infrastructure!"
       ],
       "test": [
         "General everyday shooting, menus, playback, and recipes — report any issues or rough edges"
