@@ -1,4 +1,51 @@
 {
   "schema": 1,
-  "builds": []
+  "builds": [
+    {
+      "user": "MariMul",
+      "branch": "MariMul-xt20-audit13",
+      "ref": "MariMul-xt20-audit13",
+      "slug": "MariMul-xt20-audit13",
+      "sha": "7cf14980c17acfb990e1b150a60f3c1447a6d921",
+      "tag": "MariMul_MariMul-xt20-audit13_7cf1498",
+      "version": "2026.12.29",
+      "built_at": "2026-12-29T08:35:25.061937+00:00",
+      "published_at": "2026-12-29T09:06:39Z",
+      "status": "current",
+      "ahead": 216,
+      "behind": 1475,
+      "refreshed_at": "2026-12-29T09:06:39Z",
+      "autoloader": true,
+      "cameras": [
+        {
+          "firmware": "xt20-211",
+          "model": "X-T20",
+          "version": "2.11",
+          "tested": false
+        }
+      ],
+      "new": [
+        "First FujiMod community build for the Fujifilm X-T20 (firmware 2.11), bringing 73 mods to the camera",
+        "Focal menu with grouped settings, CHOOSE FEATURES to toggle mods, MENU DETAIL, custom themes, menu animations, row ordering, overlay opacity, MY MENU (including per-slot C1–C7 profiles), and on-screen HELP for the selected row",
+        "Expanded button and dial customization (CONTROLS) with shortcuts to Recipes, Recipe Editor, QR Import, and other FujiMod pages",
+        "Focal playback with single view, grid, zoom, groups, compare, picks/rejects/stars marking, and erase",
+        "Focal Recipe & RAW Editor and ISP Film Editor with live preview and direct saving to C1–C7 slots",
+        "Full recipe workflow: Recipes with per-slot C1–C7 Custom WB Shift, Recipe EXIF tagging, QR recipe export, and live-view QR recipe import",
+        "Film simulations, SD Card Films, Hide Films, LUT Live Preview, Color Chrome, Clarity, Smooth Skin, Monochromatic Color, D-Range Priority, Tone Curve, Tone Effects, finer Tone Steps, Noise Reduction, and Grain controls",
+        "Creative analog effects: Halation, Light Leaks, Film Borders, Date Stamp, Disposable camera mode, and Effects Shuffle",
+        "Focus and capture aids: Focus Peaking, Snap Focus, Zone Focus, Focus Bracketing, Focus Stacking, Interval Timer, AE Bracketing settings, and Custom Settings Bracketing",
+        "Exposure, framing, and image quality: False Color, Highlight Meter, RAW View Assist, RAW Exposure, Custom Aspect Ratios with RAW Crop File, Framing Guidelines, Surround View, Anamorphic Desqueeze (live view and JPEG), and Ultrafine JPEG",
+        "Video features: F-Log, Movie Film simulation, higher Video Bitrate, and extended Clip Length",
+        "Camera utilities: fast Electronic Level, HUD Layout, Eye Sensor Delay, Date Folders, SD Volume Name, Internal Data Backup, and optional SD Autostart"
+      ],
+      "test": [
+        "General everyday shooting, menus, playback, and recipes — report any issues or rough edges"
+      ],
+      "problems": [
+        "**Use at your own risk** — this is an early community test build; back up your SD card before trying it and expect occasional rough edges",
+        "Clicking FOCUS AREA from the Focal menu briefly flashes Fujifilm's stock screen before returning",
+        "Intermittent brief stock flash when leaving playback or switching between LCD and EVF with the menu open"
+      ]
+    }
+  ]
 }
