@@ -1,0 +1,16 @@
+{
+  "firmware": "XT20-211",
+  "version": "2026.12.29",
+  "date": "2026-12-29",
+  "commit": "7cf14980c17acfb990e1b150a60f3c1447a6d921",
+  "fs": {
+    "/firmware.patch": {
+      "sha256": "464d84676f2b84dcbcd4326ae88f4818a18eb6b944274d84437d0ccdea9903ed",
+      "size": 2234128
+    },
+    "/lib/extensions.bin": {
+      "sha256": "2a8c14ad5f3b8dc7492f6bf827a6a0aa984446d10406e350980c5271b377a7e7",
+      "size": 5253064
+    }
+  }
+}
