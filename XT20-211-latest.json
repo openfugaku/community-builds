@@ -1,0 +1,20 @@
+{
+  "firmware": "XT20-211",
+  "version": "2027.01.01",
+  "date": "2027-01-01",
+  "commit": "71c71ca55be6ef3463fb78a1af59472a6c07c7f8",
+  "fs": {
+    "/etc/ssl/cert.pem": {
+      "sha256": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
+      "size": 200116
+    },
+    "/firmware.patch": {
+      "sha256": "b09c46f903ea5eef3c1cc4706bb18c828ef26c619b8918817f95e63be3ab4ef8",
+      "size": 1429992
+    },
+    "/lib/extensions.bin": {
+      "sha256": "eb0eba4be58f330f463b624d01e3d4cfe03b01f911e5bfc7495065a8b226f98f",
+      "size": 543524
+    }
+  }
+}
