@@ -2,6 +2,62 @@
   "schema": 1,
   "builds": [
     {
+      "user": "haibangdang",
+      "branch": "xt20-community",
+      "ref": "haibangdang/xt20-community",
+      "slug": "xt20-community",
+      "sha": "71c71ca55be6ef3463fb78a1af59472a6c07c7f8",
+      "tag": "haibangdang_xt20-community_71c71ca",
+      "version": "2027.01.01",
+      "built_at": "2027-01-01T15:41:15.142853+00:00",
+      "published_at": "2027-01-01T17:25:31Z",
+      "status": "current",
+      "ahead": 19,
+      "behind": 907,
+      "refreshed_at": "2027-01-01T17:25:31Z",
+      "autoloader": true,
+      "cameras": [
+        {
+          "firmware": "xt20-211",
+          "model": "X-T20",
+          "version": "2.11",
+          "tested": true
+        }
+      ],
+      "new": [
+        "The camera's own menu, with no FocalUI. MENU STYLE offers STANDARD, MODERN and LIGHT",
+        "MOVIE MODE is one page: size, frame rate and bit rate, up to 200 Mbps for FHD and 260 Mbps for 4K",
+        "PHASE AF RANGE: phase detection up to F11 in AF-S and in darker scenes in AF-C. AF-S PHASE RETRY: more phase readings before the contrast search",
+        "AI FACE CHECK removes false faces and keeps faces the camera loses. FAR FACE SEARCH finds small faces around the focus point. Both are on one page in AF/MF SETTING",
+        "FACE SELECT: choose the face to focus on with LEFT and RIGHT. It has no menu row, so put it on a function button",
+        "FACE RECOGNITION (experimental): registers up to 8 people and focuses on the one with the lowest number, with measuring code already in the camera's firmware",
+        "HDR MERGE: RAW CONVERSION merges the three RAW files of an AE BKT series",
+        "LUT in the I.Q. menu: `.cube` files from `FUJIMOD/LUTS`, shown in live view",
+        "The lens's focal length while zooming, in live view, the viewfinder and playback",
+        "FILM NAME COLOR: each film's name in a box with its colors. RANDOM EFFECTS: new effect settings for each picture",
+        "INTERVAL PRIORITY MODE, EXPOSURE SMOOTHING, ZONE FOCUS, SNAP FOCUS, recipes, and the film simulations and effects of the usual X-T20 build",
+        "BATTERY LOG (off by default) writes the battery's state to `FUJIMOD/BATTERY.CSV` once a minute"
+      ],
+      "test": [
+        "Does it start and stay stable on your X-T20 with firmware 2.11? Please say which lenses and which SD card you use",
+        "AF-S at F8 to F11 with PHASE AF RANGE on and off, and AF-C on people with AI FACE CHECK on and off",
+        "FACE RECOGNITION with ten measurements of each person, in the light you photograph in",
+        "FHD at 200 Mbps and 4K at 260 Mbps in movies of several minutes: does the camera stop by itself, and with which card?",
+        "HDR MERGE and LUT on real pictures, and the interval timer with INTERVAL PRIORITY MODE",
+        "HDMI output, bracketing and automatic power off with AI FACE CHECK on"
+      ],
+      "problems": [
+        "Tried on one X-T20 only. The FHD 200 Mbps choice was added after that test",
+        "4K at 260 Mbps writes more than a V30 card promises. Use a V60 card or a fast U3 card",
+        "FACE RECOGNITION is often unsure, and a stranger can get a registered name. Do not use it to decide who somebody is, and ask people before you register them",
+        "The focal length can show the wide end for a moment if the lens sends an invalid answer (found in review, not seen on a camera)",
+        "HIGHLIGHT METER, HUD LAYOUT, INTERVAL TIMER and RAW EXPOSURE have had little testing on this body",
+        "Automatic boot is not offered: hold the start buttons at each power-on. BOOT RECOVERY only restores the stock start",
+        "The build's name at the bottom of the menus touches the last row. BUILD OVERLAY in DEVELOPER SETTING turns it off",
+        "Do not update the camera's or a lens's firmware while this card is in the camera"
+      ]
+    },
+    {
       "user": "pif0",
       "branch": "xt4",
       "ref": "pif0/xt4",
