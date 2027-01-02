@@ -13,8 +13,8 @@
       "published_at": "2027-01-01T17:25:31Z",
       "status": "current",
       "ahead": 19,
-      "behind": 1281,
-      "refreshed_at": "2027-01-02T10:42:52Z",
+      "behind": 1290,
+      "refreshed_at": "2027-01-02T11:42:35Z",
       "autoloader": true,
       "cameras": [
         {
@@ -120,8 +120,8 @@
       "published_at": "2026-12-29T10:40:33Z",
       "status": "current",
       "ahead": 216,
-      "behind": 3456,
-      "refreshed_at": "2027-01-02T10:42:52Z",
+      "behind": 3465,
+      "refreshed_at": "2027-01-02T11:42:35Z",
       "autoloader": true,
       "cameras": [
         {
