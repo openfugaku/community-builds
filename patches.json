@@ -1,0 +1,614 @@
+{
+  "schema": 2,
+  "release": "2027.01.02",
+  "built_utc": "2027-01-02T17:04:23.880250+00:00",
+  "patches": {},
+  "firmwares": [
+    {
+      "id": "xt20-211",
+      "body": "xt20",
+      "processor": "X-Processor Pro",
+      "model": "X-T20",
+      "version": "2.11",
+      "sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+      "bytes": 53543984,
+      "release_date": "2024-11-28",
+      "download_url": "https://dl.fujifilm-x.com/support/firmware/x-t20-211-c11o28bm/FWUP0013.DAT",
+      "mods": [
+        "fujimod",
+        "aspect-ratio",
+        "surround-view",
+        "desqueeze",
+        "desqueeze-jpeg",
+        "jpeg-max",
+        "noise-reduction",
+        "framing-guideline",
+        "film-sims",
+        "movie-film",
+        "card-films",
+        "film-editor",
+        "color-chrome",
+        "halation",
+        "light-leaks",
+        "tone-effects",
+        "film-borders",
+        "clarity",
+        "smooth-skin",
+        "monochromatic-color",
+        "tone-curve",
+        "tone-steps",
+        "d-range-priority",
+        "highlight-meter",
+        "raw-view",
+        "f-log",
+        "raw-exposure",
+        "controls",
+        "recipes",
+        "sd-boot-v2-runtime",
+        "snap-focus",
+        "lens-compatibility",
+        "recipe-exif",
+        "hide-films",
+        "disposable",
+        "date-stamp",
+        "zone-focus",
+        "hud-layout",
+        "menu-order",
+        "usb-debug",
+        "bug-report",
+        "sd-volume-name",
+        "date-folders",
+        "custom-settings-bkt",
+        "ae-bkt-setting",
+        "interval-timer",
+        "focus-bkt",
+        "sd-boot-v2-stage1-internal-flash-install",
+        "ota-update",
+        "internal-data-backup",
+        "hardware-divide",
+        "eye-sensor-delay",
+        "video-bitrate",
+        "sd-autostart",
+        "hdr-merge",
+        "face-select",
+        "phase-af-range",
+        "face-check",
+        "face-id",
+        "menu-theme",
+        "effects-shuffle",
+        "lut-live-preview",
+        "focal-length",
+        "battery-log",
+        "film-name-color",
+        "menu-page-marks",
+        "lut-picker",
+        "menu-pages"
+      ],
+      "image_mode": "xpp-sd-boot-v2",
+      "boot_instructions": [
+        "Unzip the download and copy its files to the root of a FAT32 SD card.",
+        "With the camera off, insert the SD card and power on while holding the Rear Command Dial and Delete.",
+        "FujiMod confirms the first install at REC.",
+        "Optionally, install the SD autostart in FUJIMOD SET-UP: from then on a normal power-on with the SD card loads FujiMod, and without the SD card the camera starts stock. The same menu removes the autostart so normal power-on starts stock again."
+      ],
+      "downloads": {
+        "sd_boot_v1": false,
+        "sd_boot_v1_installable": false
+      },
+      "identity": "XT20-211",
+      "release_manifest": "XT20-211-latest.json"
+    }
+  ],
+  "sd_card_files": [
+    {
+      "path": "FFBOOT.BIN",
+      "asset": "XPP-FFBOOT.BIN",
+      "sha256": "cdd7735aee6614949a67287f78e9137df2e01f239ed840d82c32ae4d716ce3cf",
+      "bytes": 123392,
+      "processor": "X-Processor Pro"
+    },
+    {
+      "path": "FFAUTO.BIN",
+      "asset": "XPP-FFAUTO.BIN",
+      "sha256": "7bcc4e3592fd6c5c5d4c95c11c58df476de68f9d4b771c9563ea6618140f72fe",
+      "bytes": 16,
+      "processor": "X-Processor Pro"
+    },
+    {
+      "path": "FFSYS.BIN",
+      "asset": "XT20-211-FFSYS.BIN",
+      "sha256": "d72448807cd394f157e31f38f1fb8eac4f628b7ddb674fa1fc1c447c68103d8e",
+      "bytes": 2048,
+      "firmware": "xt20-211"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/AGFAOPT.JSN",
+      "asset": "584A97E1.A24",
+      "sha256": "584a97e1a2400d1f3769ed2dcda3d8801a9c9ceb6795af12de771a70ab4f4652",
+      "bytes": 703,
+      "title": "Agfa Optima",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/03/22/fujifilm-x-t1-agfa-optima-provia-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/ASTIAFX.JSN",
+      "asset": "B6D9E1B0.615",
+      "sha256": "b6d9e1b06155e70f9621820c8681981f36d50e0fec512082c80758296cb1e737",
+      "bytes": 785,
+      "title": "Astia (Fuji X Weekly)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/08/22/fujifilm-x-trans-ii-film-simulation-recipe-astia/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CALHUES.JSN",
+      "asset": "66992576.CF6",
+      "sha256": "66992576cf6d96c9aaa80fcf89af714a70a5badcc31aa109a1093900994d0b7c",
+      "bytes": 1150,
+      "title": "California Hues",
+      "author": "Mohammad (@moesdeph)",
+      "source": "https://filmsimrecipes.com/project/california-hues/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CASHMERE.JSN",
+      "asset": "909654A2.0FE",
+      "sha256": "909654a20fe5bca6bdcbc99c83c67593f83fbcb1e0b0102091a5127784ae3aeb",
+      "bytes": 1162,
+      "title": "Cashmere",
+      "author": "Michele Macaluso",
+      "source": "https://filmsimrecipes.com/project/cashmere/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CHRISCLS.JSN",
+      "asset": "636B48AD.BA0",
+      "sha256": "636b48adba040e663e3c6749b60c136731226072158cd09fe5235a73664a6d02",
+      "bytes": 897,
+      "title": "Chris Classic",
+      "author": "Chris Rahim (@chris.rahim)",
+      "source": "https://filmsimrecipes.com/project/chris-classic/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CINE800T.JSN",
+      "asset": "18D593D4.E1A",
+      "sha256": "18d593d4e1ad92b8138f2f9096e97a5833b4b446f4239df1281d1df6b40d62c6",
+      "bytes": 797,
+      "title": "CineStill 800T",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/09/26/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-cinestill-800t/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CINEGOLD.JSN",
+      "asset": "0EB4EB4D.B0D",
+      "sha256": "0eb4eb4db0d3c6de8fc07d38ab7cd8f8c79e20235446c27bb74a53cad7a886dc",
+      "bytes": 1027,
+      "title": "Cinematic Gold",
+      "author": "Grischa (@gr.scha)",
+      "source": "https://filmsimrecipes.com/project/cinematic-gold/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CLASSCHR.JSN",
+      "asset": "DD6270A9.2F2",
+      "sha256": "dd6270a92f27dc4bdb1bcfd139bd7fd7c1aa1e8e83e5a0339a46b8ad34f5eaa5",
+      "bytes": 713,
+      "title": "Classic Chrome (Fuji X Weekly)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/01/21/first-fujifilm-x-t1-film-simulation-recipes/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CLASSCON.JSN",
+      "asset": "909F5694.1FB",
+      "sha256": "909f56941fbf1c29370f16b1117197eb8f8669bd7702f0b3ab21716b69ffd804",
+      "bytes": 1213,
+      "title": "Classic Continental",
+      "author": "Richard (@richardgphotos)",
+      "source": "https://filmsimrecipes.com/project/classic-continental/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CLRNEGFL.JSN",
+      "asset": "6D2001E0.A5E",
+      "sha256": "6d2001e0a5e4d3054d08c8df685cc4941498b2354bb735add8af2966a3d2eb71",
+      "bytes": 801,
+      "title": "Color Negative Film",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2022/07/19/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-color-negative-film/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CROSSPRC.JSN",
+      "asset": "CD133C20.0A0",
+      "sha256": "cd133c200a02dea53d444509eb915d7c227ab4182fe11ac973c482ba3ed19dd9",
+      "bytes": 761,
+      "title": "Cross Process",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/07/20/fujifilm-xq1-x-trans-ii-film-simulation-recipe-cross-process/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/CUBANNEG.JSN",
+      "asset": "468FCFB1.0E4",
+      "sha256": "468fcfb10e4e2524a0411e3fa27fe73604d1492eb4b42259e65f9f5b3a1e8be6",
+      "bytes": 1069,
+      "title": "Classic Cuban Neg",
+      "author": "Osan Bilgi (@osanbilgi)",
+      "source": "https://filmsimrecipes.com/project/classic-cuban-neg/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/EKTA100.JSN",
+      "asset": "E0EFD146.E48",
+      "sha256": "e0efd146e4854dcc91827f0a11406f19c2b7b38a79bb0b41b0cd1e3dbc560f26",
+      "bytes": 712,
+      "title": "Ektachrome 100SW",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/02/17/fujifilm-x-t1-x-trans-ii-ektachrome-100sw-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/ETERNA.JSN",
+      "asset": "315FADA8.A1D",
+      "sha256": "315fada8a1db730c77094132029696375cfb7c122e77d24f293b19a98a87e8ab",
+      "bytes": 776,
+      "title": "Eterna (Fuji X Weekly)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/06/11/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-eterna/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/FUJICHRM.JSN",
+      "asset": "E86B4400.6BA",
+      "sha256": "e86b44006ba4445d8624008c663832f547ecc69fd9404d2689ad28c178cbe116",
+      "bytes": 781,
+      "title": "Fujichrome Slide",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2022/09/09/fujifilm-x70-x-trans-ii-film-simulation-recipe-fujichrome-slide/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/FUJIPRO.JSN",
+      "asset": "09A2C323.7B2",
+      "sha256": "09a2c3237b2bd7336ee93e4c67de6483fcb6d982785c639fd25e53f5ca49e7cb",
+      "bytes": 1130,
+      "title": "Fujicolor Pro (X-Trans III)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2023/05/08/fujicolor-pro-fujifilm-x-trans-iii-x-t3-x-t30-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/GOLD200.JSN",
+      "asset": "4CEFEBFF.3AF",
+      "sha256": "4cefebff3afd192fa2295452b1a9fe04e649b4d89960d2139b1af7a273c6d6fe",
+      "bytes": 1080,
+      "title": "Kodak Gold 200 (X-T30)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/04/16/my-fujifilm-x-t30-kodak-gold-200-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/HIGHEND.JSN",
+      "asset": "A1B9FDF3.F0E",
+      "sha256": "a1b9fdf3f0ebf6f57de00b94d1a69d64e996756b332d7f9e628046c8cb922a7d",
+      "bytes": 1067,
+      "title": "High End",
+      "author": "Christophe Schmitt",
+      "source": "https://filmsimrecipes.com/project/high-end/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/JONSCC.JSN",
+      "asset": "118571CC.639",
+      "sha256": "118571cc6395895aa9a3425be81e121a8dd76dd04b04d0487e422397967db11e",
+      "bytes": 781,
+      "title": "Jon's Classic Chrome",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/02/21/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-jons-classic-chrome/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/KODACH64.JSN",
+      "asset": "8D9F1458.AC6",
+      "sha256": "8d9f1458ac6011c93d693a4f9bdd5f533cfed2959c2d670b89716a17c4a6faa7",
+      "bytes": 798,
+      "title": "Kodachrome 64",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/02/03/my-fujifilm-x-t1-x-trans-ii-kodachrome-64-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/KODACHII.JSN",
+      "asset": "0E7C757C.BE9",
+      "sha256": "0e7c757cbe9c49dd31559424932c3cf807d4eab1c8dcd153897313f1b9fb1e76",
+      "bytes": 777,
+      "title": "Kodachrome II",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/02/12/fujifilm-x-t1-x-trans-ii-kodachrome-ii-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/KODACLR.JSN",
+      "asset": "40711EA5.6AA",
+      "sha256": "40711ea56aafb382b79f5de14b3f307edfda8c0d1765f7c6ab1558d93b046533",
+      "bytes": 732,
+      "title": "Kodacolor",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/02/03/my-fujifilm-x-t1-x-trans-ii-kodacolor-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/KODAKCLR.JSN",
+      "asset": "C71F43AF.991",
+      "sha256": "c71f43af991f139763239d9cfcdc7edff8a6fa7beea26ee7e2e97a2f3fe326f9",
+      "bytes": 786,
+      "title": "Classic Kodak Color",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2022/09/28/fujifilm-x70-x-trans-ii-film-simulation-recipe-classic-kodak-chrome/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/KODAKCN.JSN",
+      "asset": "8B2B8544.EC9",
+      "sha256": "8b2b8544ec9d7a5d80c329302c73fd9b88712efbea7b85a5bb522c72102c0c8f",
+      "bytes": 797,
+      "title": "Kodak Color Negative",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2022/09/04/fujifilm-x70-x-trans-ii-film-simulation-recipe-kodak-color-negative/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/KODCL200.JSN",
+      "asset": "251E40E1.CFA",
+      "sha256": "251e40e1cfa7870bed3ff4fdae1461d889fe6ec1fb7ac6695be883d2164c50d8",
+      "bytes": 797,
+      "title": "Kodacolor 200",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/11/02/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-kodacolor-200/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/LASTSUMR.JSN",
+      "asset": "F6914760.B0A",
+      "sha256": "f6914760b0a8c525ff6bb0890877f4c596bccfe63373df97297c385e3b156ac5",
+      "bytes": 1195,
+      "title": "Last Summer Roll",
+      "author": "DE LUCA EMANUELE (@emadeluca89)",
+      "source": "https://filmsimrecipes.com/project/last-summer-roll/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/LEICAX.JSN",
+      "asset": "37ACD6EF.0BD",
+      "sha256": "37acd6ef0bdd870a8f45ba63cec3673e5672de68cb3b6d83669385797adc89b2",
+      "bytes": 1167,
+      "title": "LEICA X",
+      "author": "jal-co / Carl Cruz",
+      "source": "https://github.com/jal-co/jalco-fuji-recipes/blob/main/recipes/leica-x.md"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/LOMO100.JSN",
+      "asset": "0C038392.6F8",
+      "sha256": "0c0383926f89b8702c431530a40126786e30cb53270b33617a190bc340803637",
+      "bytes": 780,
+      "title": "Lomography Color 100",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/07/22/fujifilm-xq1-x-trans-ii-film-simulation-recipe-lomography-color-100/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/MONORED.JSN",
+      "asset": "DAB6BE09.22F",
+      "sha256": "dab6be0922fd0a582847f9e78d1afc3e3ff72b72e05826a32175b45258257cba",
+      "bytes": 768,
+      "title": "Monochrome Red",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2022/09/06/fujifilm-x70-x-trans-ii-film-simulation-recipe-monochrome-red/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PLAT200.JSN",
+      "asset": "BC0B522B.50D",
+      "sha256": "bc0b522b50d7b65a4d9c5a722847b9c4c45f26397d97bad640e440e287372974",
+      "bytes": 779,
+      "title": "Kodak Platinum 200",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/06/07/fujifilm-x-trans-ii-film-simulation-recipe-kodak-platinum-200/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTO200.JSN",
+      "asset": "D8EB021F.CDC",
+      "sha256": "d8eb021fcdc135fa3bae8baaab8f0501cb170f67fcbf75de92358d382d3d6def",
+      "bytes": 770,
+      "title": "Porto 200",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/10/27/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-porto-200/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTRA16.JSN",
+      "asset": "48ECA458.140",
+      "sha256": "48eca458140ede17206f80425f847faa2142aeacdda8d0427aed1be885d8ffe1",
+      "bytes": 771,
+      "title": "Kodak Portra 160",
+      "author": "Piotr Skrzypek / Ritchie Roesch",
+      "source": "https://fujixweekly.com/2020/03/29/not-my-fujifilm-x-t1-x-trans-ii-kodak-portra-160-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTRA4F.JSN",
+      "asset": "126FD084.23B",
+      "sha256": "126fd08423b1d45dc7842efc99266f0daa2c107039e62475553cbaa02595dace",
+      "bytes": 986,
+      "title": "Kodak Portra 400 (X100F)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2018/05/30/my-fujifilm-x100f-kodak-portra-400-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTRA82.JSN",
+      "asset": "FE65587C.73E",
+      "sha256": "fe65587c73ec9f25c6bcc3c82f9ac541e9a578c2a7e9643927469f73c6175b86",
+      "bytes": 1125,
+      "title": "Kodak Portra 800 v2",
+      "author": "Thomas Schwab; posted by Ritchie Roesch",
+      "source": "https://fujixweekly.com/2021/05/17/fujifilm-x-trans-iv-film-simulation-recipe-kodak-portra-800-v2/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTRA8V.JSN",
+      "asset": "215A9682.F6F",
+      "sha256": "215a9682f6fd93389534be7bae1e18f4adeb28a2ed0a523d14794ca2a659434b",
+      "bytes": 1148,
+      "title": "Kodak Portra 800 (X100V)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/11/03/fujifilm-x100v-film-simulation-recipe-kodak-portra-800/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTRADS.JSN",
+      "asset": "3C259A75.442",
+      "sha256": "3c259a754426db34c04a7e2b664feb311de6bb6b2eed7eec36ac51566bbc6572",
+      "bytes": 1015,
+      "title": "Kodak Portra do Sol",
+      "author": "Gilson Teixeira (@the_hyper)",
+      "source": "https://filmsimrecipes.com/project/kodak-portra-do-sol/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PORTRAV2.JSN",
+      "asset": "C5F380DC.DB1",
+      "sha256": "c5f380dcdb1e01deec1a512068d73188094543475e52961c37a5086edf5eb2af",
+      "bytes": 768,
+      "title": "Portra v2",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/04/18/fujifilm-x-trans-ii-film-simulation-recipe-portra-v2/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PROFILM.JSN",
+      "asset": "D6DD28A6.A54",
+      "sha256": "d6dd28a6a540d7f705781b266dfe21fe843fd1d7002146cb628ddf2fd75dafb4",
+      "bytes": 771,
+      "title": "Pro Film",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2023/08/08/pro-film-fujifilm-x70-x-trans-ii-film-simulation-recipe/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/PROVIANG.JSN",
+      "asset": "9CF8673D.DD9",
+      "sha256": "9cf8673ddd95bd034d3300d9744c20088b0fd390d1e4c9d81a766005e8d60ed9",
+      "bytes": 784,
+      "title": "Provia Negative",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2023/03/20/fujifilm-x-trans-ii-film-simulation-recipe-provia-negative/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/RCP3001.JSN",
+      "asset": "AFB1FA22.541",
+      "sha256": "afb1fa2254198668d4c58bfa3af5a64c468b18799539fb89f136ef8b9dbfb787",
+      "bytes": 865,
+      "title": "3001",
+      "author": "Shadi Mahayni (@shadi.3001)",
+      "source": "https://filmsimrecipes.com/project/3001/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/REGPORTR.JSN",
+      "asset": "76BAE5E4.FB9",
+      "sha256": "76bae5e4fb9854a574531683d611b2336772fe1931ecde4992281b1479796969",
+      "bytes": 1067,
+      "title": "Reggie's Portra",
+      "author": "Reggie Ballesteros (Reggie B); posted by Ritchie Roesch",
+      "source": "https://fujixweekly.com/2022/06/11/fujifilm-x-trans-iv-film-simulation-recipe-reggies-portra/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/REGSUPER.JSN",
+      "asset": "DE6F0AB2.CB6",
+      "sha256": "de6f0ab2cb662562605e3c3cd850f428430036ce049629971fe3f9b9df096532",
+      "bytes": 1075,
+      "title": "Reggie's Superia",
+      "author": "Reggie Ballesteros (Reggie B); posted by Ritchie Roesch",
+      "source": "https://fujixweekly.com/2026/03/12/reggies-superia-a-fujifilm-recipe-for-x-trans-iv-v-cameras/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/RETRONEG.JSN",
+      "asset": "31A3675F.A3C",
+      "sha256": "31a3675fa3c0aae659f83590a86cf39c774ae01f72ff014f840ef124178629d9",
+      "bytes": 1105,
+      "title": "Retro Negative",
+      "author": "Serhat (@sartfilm)",
+      "source": "https://filmsimrecipes.com/project/retro-negative/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/REWINDER.JSN",
+      "asset": "791FFC7B.A7A",
+      "sha256": "791ffc7ba7ac1eb1d1db3d8880f57d17cb5a0103b1f799b73cf1063ee07f9c2e",
+      "bytes": 1146,
+      "title": "The Rewinder",
+      "author": "Nathalie Boucry (Fujifilm FS RECIPE)",
+      "source": "https://www.fujifilm-x.com/en-us/stories/classic-neg-fs-recipe-x-nathalie-boucry"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/SCANNEG.JSN",
+      "asset": "AE5A6425.519",
+      "sha256": "ae5a64255192d46998c65dcf756a22176484f3c0c09a8624b865deb3071bbaaa",
+      "bytes": 805,
+      "title": "Scanned Negative",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2022/01/24/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-scanned-negative/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/SEPIAXT.JSN",
+      "asset": "B88F905F.98E",
+      "sha256": "b88f905f98ed4fad0c3e505b171d4eb116470c36922cc5439b8301b6c2fed1b9",
+      "bytes": 667,
+      "title": "Sepia (X-Trans II variant)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/07/01/sepia-the-forgotten-film-simulation/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/SUMMERNG.JSN",
+      "asset": "641A110C.D44",
+      "sha256": "641a110cd4487f55b220166d38372b2814a7d2fdbd49f9f3c3679752fc12e535",
+      "bytes": 847,
+      "title": "Summer Negative",
+      "author": "Jamie Chance",
+      "source": "https://filmsimrecipes.com/project/summer-negative/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/SUMMRCHR.JSN",
+      "asset": "D7B4232D.E3F",
+      "sha256": "d7b4232de3f335206c48ba7f40e18df8080e487a7056de76464e84b7c931f272",
+      "bytes": 1098,
+      "title": "Summer Chrome",
+      "author": "Osan Bilgi (@osanbilgi)",
+      "source": "https://filmsimrecipes.com/project/summer-chrome/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/SUMMRMAD.JSN",
+      "asset": "87CAFA25.622",
+      "sha256": "87cafa256227eff850a364963b0ef663b1e324b5bc64fa3c07761af9ec7eef79",
+      "bytes": 1070,
+      "title": "Summer Made",
+      "author": "Grischa (@gr.scha)",
+      "source": "https://filmsimrecipes.com/project/summer-made/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/TRIX400.JSN",
+      "asset": "E68A1579.A0B",
+      "sha256": "e68a1579a0b87b5324fda0ad8a57085f9d3a2ddc937b24193cfd776b688ace10",
+      "bytes": 1154,
+      "title": "Kodak Tri-X 400",
+      "author": "Anders Lindborg; posted by Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/06/18/fujifilm-x100v-film-simulation-recipe-kodak-tri-x-400/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/VELVIAFX.JSN",
+      "asset": "56E53270.FD2",
+      "sha256": "56e53270fd272adfd6abdef95bec83ceb9a724243ad552fef73d57e2924eb100",
+      "bytes": 698,
+      "title": "Velvia (Fuji X Weekly)",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2020/01/21/first-fujifilm-x-t1-film-simulation-recipes/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/WINTSLID.JSN",
+      "asset": "86C3BC3B.A04",
+      "sha256": "86c3bc3ba04c43cc36084d3778fb736617d90a902dae437b8e97b5565d325742",
+      "bytes": 793,
+      "title": "Winter Slide",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/12/13/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-winter-slide/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/YAKISUGI.JSN",
+      "asset": "0BB1630A.C67",
+      "sha256": "0bb1630ac67099ab7f96d4131059ff834241e42ec696c4d4a71798986649e3aa",
+      "bytes": 1021,
+      "title": "Yakisugi",
+      "author": "Mehdi Berrada",
+      "source": "https://film.recipes/2022/08/11/yakisugi-film-recipe-by-mehdi-berrada/"
+    },
+    {
+      "path": "FUJIMOD/RECIPES/YOSEMITE.JSN",
+      "asset": "D130C6CF.E1C",
+      "sha256": "d130c6cfe1cebce70d4e8070c1367f58949898f8ac614582abc7ecf02ad2a47a",
+      "bytes": 769,
+      "title": "Yosemite Velvia",
+      "author": "Ritchie Roesch (Fuji X Weekly)",
+      "source": "https://fujixweekly.com/2021/06/07/fujifilm-x-trans-ii-film-simulation-recipe-yosemite-velvia/"
+    }
+  ],
+  "community": {
+    "builder": "haibangdang"
+  }
+}
